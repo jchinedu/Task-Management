@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS token_denylist (
+  jti VARCHAR(36) PRIMARY KEY,
+  expires_at DATETIME NOT NULL
+);
